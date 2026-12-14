@@ -1,0 +1,6 @@
+{
+  "name": "ArogyaPulse",
+  "description": "Smart hospital command center with NEWS2 clinical triage lab, live ICU bed map, priority OPD queue, blood compatibility bank, and oxygen monitor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

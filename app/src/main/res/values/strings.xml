@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ArogyaPulse</string>
+    <string name="cd_hospital_hero">Smart Hospital Command Center illustration</string>
+    <string name="cd_triage_banner">Clinical telemetry and ECG monitor illustration</string>
+    <string name="cd_toggle_language">Switch between English and Gujarati language</string>
+    <string name="cd_toggle_code_blue">Toggle Emergency Code Blue alert</string>
+    <string name="cd_call_ambulance">Dial 108 Ambulance emergency number</string>
+    <string name="cd_call_helpline">Dial 112 National Emergency helpline</string>
+    <string name="cd_bed_tile">Hospital bed status card</string>
+    <string name="cd_increase_stock">Increase blood stock units</string>
+    <string name="cd_decrease_stock">Decrease blood stock units</string>
+    <string name="cd_cpr_metronome">Toggle CPR 110 BPM visual rhythm guide</string>
+</resources>
